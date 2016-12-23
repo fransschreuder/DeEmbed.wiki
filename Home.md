@@ -35,3 +35,5 @@ cd build
 qmake ..
 make
 ```
+#Installation on Ubuntu
+See [Installation on Ubuntu](https://github.com/fransschreuder/DeEmbed/wiki/Installation-on-Ubuntu)
