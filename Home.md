@@ -42,3 +42,7 @@ make
 ```
 #Installation on Ubuntu
 See [Installation on Ubuntu](https://github.com/fransschreuder/DeEmbed/wiki/Installation-on-Ubuntu)
+
+#Installation on Windows
+Windows users can find a binary on
+https://github.com/fransschreuder/DeEmbed/releases
